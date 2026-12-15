@@ -34,8 +34,8 @@ vesc_to_odom_node:
     # publish odom to base link tf
     publish_tf: true
     use_servo_cmd_to_calc_angular_velocity: true
-    # car wheelbase is about 25cm
-    wheelbase: .25
+    # car wheelbase is about 32.4cm (Traxxas lists 324 mm for the Slash 4X4)
+    wheelbase: 0.324
 
 # No longer needed, all parameters are shared
 # vesc_driver:
